@@ -41,7 +41,7 @@ app.use("/api", resultRoutes);
 // test route
 
 console.log("MONGO: ", process.env.MONGO_URI);
-console.log("JWT:", process.env.JWT_SECRET);
+//console.log("JWT:", process.env.JWT_SECRET);
 // connect database
 connectDB().catch(err => {
   console.log("DB ERROR:", err);
@@ -59,5 +59,5 @@ app.get("/", (req, res) => {
 });
 
 // optional debug
-console.log("Gemini Key:", process.env.GEMINI_API_KEY);
+//console.log("Gemini Key:", process.env.GEMINI_API_KEY);
 export default app;
